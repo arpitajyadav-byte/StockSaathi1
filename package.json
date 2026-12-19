@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "concurrently \"npm run server\" \"vite --open /index-react.html --bypass-lock\"",
     "server": "node server.js",
-    "build": "vite build",
+    "prepare-vercel": "node scripts/prepare-vercel.mjs",
+    "build": "npm run prepare-vercel && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

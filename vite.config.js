@@ -7,6 +7,5 @@ export default defineConfig({
     proxy: {
       '/api': 'http://localhost:3001'
     }
-  },
-  build: { rollupOptions: { input: 'index-react.html' } }
+  }
 });
